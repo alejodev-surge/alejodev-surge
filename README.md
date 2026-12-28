@@ -1,30 +1,57 @@
-# Hola, soy Alejo 👋
+<div align="center">
 
-Desarrollador en etapa inicial enfocado en **desarrollo web**, con experiencia práctica en **Laravel** y **Python**, trabajando en **Linux + Docker** y aprendiendo cada día mediante proyectos reales.
+# AlejoDev
 
-- 🌱 Actualmente profundizando en **Laravel** (MVC, Eloquent, CRUDs, Blade/Bootstrap/Tailwind) y **Python**.
-- 🛠️ Enfoque práctico: aprender construyendo, documentando y depurando aplicaciones.
-- 🔍 Experiencia complementaria en **QA, administración de plataformas y documentación técnica**.
+### Web Development & QA
+
+![Focus](https://img.shields.io/badge/Focus-Web_Development_%26_QA-8B5CF6?style=flat-square&logoColor=white)
+![Stack](https://img.shields.io/badge/Stack-Laravel_%7C_Python_%7C_Docker-0A090E?style=flat-square&logo=docker&logoColor=22D3EE)
+
+<p align="center">
+  I build solid web solutions and reproducible environments.<br />
+  Hands-on experience with <strong>Laravel</strong>, <strong>Python</strong>, <strong>Linux</strong>, and <strong>Docker</strong>, focused on software quality and clear documentation.
+</p>
+
+[📫 Send Email](mailto:alejodev-surge@protonmail.com)
+
+</div>
 
 ---
 
-## 🧰 Stack y herramientas
+## ⚡ Stack & Tools
 
-- **Backend & Frameworks:** PHP, Laravel, Python
-- **Frontend:** HTML5, CSS3, Bootstrap, Tailwind CSS, Blade
-- **Bases de datos:** MySQL, SQLite
-- **Entorno & Herramientas:** Linux, Docker, Docker Compose, Git, VS Code
-- **Gestión & QA:** Trello, pruebas funcionales, documentación y SEO
+- **Backend & Frameworks:**
+  ![PHP](https://img.shields.io/badge/PHP-0A090E?style=flat-square&logo=php&logoColor=C4B5FD)
+  ![Laravel](https://img.shields.io/badge/Laravel-0A090E?style=flat-square&logo=laravel&logoColor=C4B5FD)
+  ![Python](https://img.shields.io/badge/Python-0A090E?style=flat-square&logo=python&logoColor=C4B5FD)
+
+- **Frontend & Databases:**
+  ![HTML5](https://img.shields.io/badge/HTML5-0A090E?style=flat-square&logo=html5&logoColor=C4B5FD)
+  ![CSS3](https://img.shields.io/badge/CSS3-0A090E?style=flat-square&logo=css3&logoColor=C4B5FD)
+  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0A090E?style=flat-square&logo=tailwindcss&logoColor=C4B5FD)
+  ![Bootstrap](https://img.shields.io/badge/Bootstrap-0A090E?style=flat-square&logo=bootstrap&logoColor=C4B5FD)
+  ![MySQL](https://img.shields.io/badge/MySQL-0A090E?style=flat-square&logo=mysql&logoColor=C4B5FD)
+  ![SQLite](https://img.shields.io/badge/SQLite-0A090E?style=flat-square&logo=sqlite&logoColor=C4B5FD)
+
+- **Environment & QA:**
+  ![Linux](https://img.shields.io/badge/Linux-0A090E?style=flat-square&logo=linux&logoColor=22D3EE)
+  ![Docker](https://img.shields.io/badge/Docker-0A090E?style=flat-square&logo=docker&logoColor=22D3EE)
+  ![Git](https://img.shields.io/badge/Git-0A090E?style=flat-square&logo=git&logoColor=22D3EE)
+  ![Trello](https://img.shields.io/badge/QA_%2F_Trello-0A090E?style=flat-square&logo=trello&logoColor=22D3EE)
 
 ---
 
-## 🚀 En qué estoy trabajando
+## 🚀 Focus & Hands-on Experience
 
-- **Aplicaciones web con Laravel + Docker:** módulos CRUD, catálogos y sistemas de mantenimiento.
-- **Lógica y automatización con Python:** scripts de apoyo y práctica de programación.
-- **Calidad de software:** revisión de flujos, reporte de errores y organización de documentación.
+- **Laravel + Docker Apps:** Building CRUD modules, catalogs, and equipment maintenance systems inside reproducible containerized environments.
+- **Python Automation:** Scripts and backend logic to streamline repetitive tasks and support technical workflows.
+- **QA & Documentation:** Functional testing, structured bug reporting, and clear technical documentation.
 
-## 📫 Contacto
+---
 
-- **GitHub**: [github.com/ialejodev](https://github.com/ialejodev)
-- **Email:** [ialejodev@proton.me](mailto:ialejodev@proton.me)
+## 📫 Contact
+
+Have a project in mind or want to check out my code? Reach out or browse my repositories:
+
+- **GitHub:** [github.com/alejodev-surge](https://github.com/alejodev-surge)
+- **Email:** [alejodev-surge@protonmail.com](mailto:alejodev-surge@protonmail.com)
